@@ -2,5 +2,7 @@ node_modules
 package.json
 package-lock.json
 bun.lock
+herdr*
+plugins/
 
 *.bak
