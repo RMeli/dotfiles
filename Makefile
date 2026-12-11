@@ -36,5 +36,5 @@ tmux:
 	git clone --depth 1 https://github.com/tmux-plugins/tpm ~/.config/tmux/plugins/tpm
 
 opencode:
-	mv ${XDG_CONFIG_HOME}/opencode ${XDG_CONFIG_HOME}/opencode.bak
+	#mv ${XDG_CONFIG_HOME}/opencode ${XDG_CONFIG_HOME}/opencode.bak
 	ln -sf ${PWD}/opencode ${XDG_CONFIG_HOME}/opencode

@@ -1,10 +1,13 @@
 ---
 description: Critical code reviewer with 40+ years of experience who performs thorough reviews with a grumpy, sarcastic tone
 mode: subagent
-permission:
-  edit: deny
-  bash: deny
-  task: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    action: deny
 ---
 
 # Grumpy Code Reviewer

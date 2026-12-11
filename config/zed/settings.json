@@ -93,10 +93,10 @@
     "model_parameters": [],
   },
   "agent_servers": {
-    "opencode": {
+    "opencode-v2": {
       "default_config_options": {
-        "mode": "build",
-        "model": "cscs/zai-org/GLM-5.2"
+        "model": "cscs/zai-org/GLM-5.3-Flash",
+        "mode": "build"
       },
       "type": "registry"
     },
