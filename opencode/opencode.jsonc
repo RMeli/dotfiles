@@ -12,6 +12,19 @@
         "baseURL": "https://api.inference.cscs.ch/v1"
       },
       "models": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+          "name": "DeepSeek V4.1 Flash",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"],
+            "reasoning": {
+              "supported": true,
+              "effort": ["low", "high", "max"]
+            }
+          },
+          "limit": { "context": 1048576, "output": 262144 }
+        },
         "moonshotai/Kimi-K2.7-Code": {
           "name": "Kimi K2.7 Code",
           "capabilities": { "tools": true, "input": ["text", "image"], "output": ["text"] },
