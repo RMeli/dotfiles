@@ -1,6 +1,18 @@
-.PHONY: help bashshell conda starship nvim zed module tmux opencode
+.PHONY: help bashshell conda starship nvim zed module tmux opencode skills
 
 .DEFAULT_GOAL := help
+
+help:
+	@echo "Targets:"
+	@echo "  bashshell  - soft link bash files"
+	@echo "  conda      - soft link .condarc"
+	@echo "  starship   - soft link starship.toml"
+	@echo "  nvim       - soft link .config/nvim"
+	@echo "  zed        - soft link .config/zed/settings.json"
+	@echo "  module     - soft link modulerc and modulefiles"
+	@echo "  tmux       - soft link tmux.conf and clone tpm"
+	@echo "  opencode   - soft link opencode config"
+	@echo "  skills     - soft link agent skills into ~/.agents/skills and ~/.claude/skills"
 
 bashshell:
 	@echo "Soft link bash files"
@@ -38,3 +50,10 @@ tmux:
 opencode:
 	#mv ${XDG_CONFIG_HOME}/opencode ${XDG_CONFIG_HOME}/opencode.bak
 	ln -sf ${PWD}/opencode ${XDG_CONFIG_HOME}/opencode
+
+skills:
+	@echo ">>> Soft link agent skills"
+	mkdir -p ${HOME}/.agents ${HOME}/.claude
+	rm -rf ${HOME}/.agents/skills ${HOME}/.claude/skills
+	ln -sfn ${PWD}/skills ${HOME}/.agents/skills
+	ln -sfn ${PWD}/skills ${HOME}/.claude/skills
